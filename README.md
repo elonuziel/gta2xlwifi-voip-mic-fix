@@ -34,3 +34,7 @@ adb push gta2xlwifi-voip-mic-fix.zip /data/local/tmp/
 adb shell su -c "ksud module install /data/local/tmp/gta2xlwifi-voip-mic-fix.zip"
 adb reboot
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
