@@ -1,0 +1,6 @@
+id=gta2xlwifi_voip_mic_fix
+name=SM-T590 (gta2xlwifi) VoIP Mic Fix
+version=v1.0.0
+versionCode=100
+author=elonuziel
+description=Fixes missing VoIP, speakerphone, headset, and camcorder microphone paths in /vendor/etc/mixer_paths.xml on Galaxy Tab A 10.5 (SM-T590 / gta2xlwifi) LineageOS builds.
