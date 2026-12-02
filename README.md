@@ -1,10 +1,10 @@
 # SM-T590 (`gta2xlwifi`) VoIP Mic Fix
 
-A lightweight KernelSU / APatch / Magisk module that fixes broken microphone input during VoIP and video calls (Google Meet, WhatsApp, Telegram, etc.) on **Samsung Galaxy Tab A 10.5 (2018) Wi-Fi (`SM-T590` / `gta2xlwifi`)** unofficial LineageOS builds.
+A lightweight KernelSU / APatch / Magisk module that fixes broken microphone input during VoIP and video calls (Google Meet, WhatsApp, Telegram, Zoom etc.) on **Samsung Galaxy Tab A 10.5 (2018) Wi-Fi (`SM-T590` / `gta2xlwifi`)** unofficial LineageOS builds.
 
 ## Root Cause
 
-On `SM-T590` LineageOS builds (`24.0-20261028-UNOFFICIAL-gta2xlwifi`), `/vendor/lib64/hw/audio.primary.msm8953.so` routes VoIP / speakerphone / wired-headset / camcorder audio capture through standard Qualcomm mixer path names:
+On some `SM-T590` LineageOS builds, `/vendor/lib64/hw/audio.primary.msm8953.so` routes VoIP / speakerphone / wired-headset / camcorder audio capture through standard Qualcomm mixer path names:
 
 - `voice-speaker-mic`
 - `voice-speaker-dmic-ef`
