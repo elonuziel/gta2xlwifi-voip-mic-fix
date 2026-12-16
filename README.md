@@ -2,6 +2,10 @@
 
 A lightweight KernelSU / APatch / Magisk module that fixes broken microphone input during VoIP and video calls (Google Meet, WhatsApp, Telegram, Zoom etc.) on **Samsung Galaxy Tab A 10.5 (2018) Wi-Fi (`SM-T590` / `gta2xlwifi`)** unofficial LineageOS builds.
 
+## Disclosure
+
+This module was put together with AI assistance (analysis, module packaging and scripts) and tested by the author on an SM-T590. Please review the mixer path mappings before use; not every mapping is guaranteed correct for every setup.
+
 ## Root Cause
 
 On some `SM-T590` LineageOS builds, `/vendor/lib64/hw/audio.primary.msm8953.so` routes VoIP / speakerphone / wired-headset / camcorder audio capture through standard Qualcomm mixer path names:
