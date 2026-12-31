@@ -16,6 +16,7 @@ MODULE_FILES: list[tuple[str, int]] = [
     ("post-fs-data.sh", 0o755),
     ("uninstall.sh", 0o755),
     ("system/vendor/etc/mixer_paths.xml", 0o644),
+    ("system/vendor/etc/audio_effects.xml", 0o644),
 ]
 
 TEXT_EXTENSIONS = {".sh", ".prop", ".xml"}
@@ -52,6 +53,7 @@ def read_normalized_bytes(path: Path) -> bytes:
 
 def build_zip(output_path: Path) -> None:
     validate_xml(ROOT / "system/vendor/etc/mixer_paths.xml")
+    validate_xml(ROOT / "system/vendor/etc/audio_effects.xml")
 
     for rel, _ in MODULE_FILES:
         if not (ROOT / rel).is_file():
