@@ -4,7 +4,7 @@
 SKIPUNZIP=0
 
 ui_print "************************************************"
-ui_print "  SM-T590 (gta2xlwifi) VoIP Mic Fix v1.1.0      "
+ui_print "  SM-T590 (gta2xlwifi) VoIP Mic Fix v1.1.1      "
 ui_print "************************************************"
 
 for f in mixer_paths.xml audio_effects.xml; do

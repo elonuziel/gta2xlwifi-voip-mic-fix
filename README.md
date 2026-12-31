@@ -30,7 +30,7 @@ Additionally, on `SM-T590` LineageOS builds (`4.9.337-perf+`):
 
 This module overlays two files under `/vendor/etc/` (with a `post-fs-data.sh` bind-mount fallback using `u:object_r:vendor_configs_file:s0` SELinux context so it works on KernelSU / ReSukiSU setups even without a metamodule):
 
-1. `/vendor/etc/mixer_paths.xml` — adds the missing QCOM HAL input `<path>` definitions, routing `voice-mic`, `voice-dmic-ef`, `voice-speaker-mic`, and `voice-speaker-dmic-ef` to mono `handset-mic` (`L/L`) at stock gain (`47`).
+1. `/vendor/etc/mixer_paths.xml` — adds the missing QCOM HAL input `<path>` definitions and routes `speaker-mic`, `speaker-dmic-endfire`, `dmic-endfire`, `voice-mic`, `voice-dmic-ef`, `voice-speaker-mic`, and `voice-speaker-dmic-ef` to mono `handset-mic` (`L/L`) at stock gain (`47`).
 2. `/vendor/etc/audio_effects.xml` — switches `voice_communication` `aec` and `ns` from the broken QCOM DSP Fluence stub (`libqcomvoiceprocessing.so`) to AOSP's WebRTC software AEC3/NS (`libaudiopreprocessing.so`).
 
 ## Build & Install

@@ -1,6 +1,6 @@
 id=gta2xlwifi_voip_mic_fix
 name=SM-T590 (gta2xlwifi) VoIP Mic Fix
-version=v1.1.0
-versionCode=110
+version=v1.1.1
+versionCode=111
 author=elonuziel
 description=Fixes missing VoIP/headset/camcorder mic paths in mixer_paths.xml, routes VoIP speaker mic to mono handset-mic at stock gain, and switches voice_communication AEC/NS to AOSP WebRTC libaudiopreprocessing.so on Galaxy Tab A 10.5 (SM-T590 / gta2xlwifi).
